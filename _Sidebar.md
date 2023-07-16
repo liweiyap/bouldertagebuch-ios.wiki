@@ -5,5 +5,6 @@
   * [[Version distributions|Version distributions]]
 * Coding conventions
   * [[Extensions|[Coding Conventions] Extensions]]
+  * [[Folder structure|[Coding Conventions] Folder structure]]
 * Responsiveness
   * [[Light vs Dark mode|[Responsiveness] Light vs Dark mode]]
