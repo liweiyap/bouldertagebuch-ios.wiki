@@ -1,0 +1,1 @@
+* https://www.appypie.com/weak-vs-strong-references-swift
