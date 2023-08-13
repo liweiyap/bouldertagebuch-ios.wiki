@@ -6,6 +6,8 @@
 * Coding conventions
   * [[Extensions|[Coding Conventions] Extensions]]
   * [[Folder structure|[Coding Conventions] Folder structure]]
+* Principles of development
+  * [[Android vs iOS Lifecycle|[Principles] Android vs iOS Lifecycle]]
 * Responsiveness
   * [[Light vs Dark mode|[Responsiveness] Light vs Dark mode]]
   * [[Localization|[Responsiveness] Localization]]
