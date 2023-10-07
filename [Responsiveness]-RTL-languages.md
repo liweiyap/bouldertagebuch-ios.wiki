@@ -1,4 +1,4 @@
-* [Overview](https://novinfard.medium.com/make-your-ios-app-compatible-with-right-to-left-languages-in-swiftui-and-uikit-bdb164892ce3)
+* [Storyboard](https://novinfard.medium.com/make-your-ios-app-compatible-with-right-to-left-languages-in-swiftui-and-uikit-bdb164892ce3)
   * Already using leading/trailing constraints instead of left/right constraints
   * Already using natural alignment
 * [Automatically detect if system language is RTL](https://stackoverflow.com/questions/11352342/ios-determine-if-device-language-is-right-to-left-rtl)
