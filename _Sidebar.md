@@ -13,3 +13,4 @@
   * [[Light vs Dark mode|[Responsiveness] Light vs Dark mode]]
   * [[Localization|[Responsiveness] Localization]]
   * [[Scalable font size|[Responsiveness] Scalable font size]]
+  * [[RTL languages|[Responsiveness] RTL languages]]
