@@ -9,7 +9,7 @@
 * Principles of development
   * [[Android vs iOS Lifecycle|[Principles] Android vs iOS Lifecycle]]
   * [[Weak vs Strong references in Swift|[Principles] Weak vs Strong references in Swift]]
-  * [[Keyword `guard`|[Principles] Keyword `guard`]]
+  * [[Keyword `guard`|[Principles] guard]]
 * Responsiveness
   * [[Light vs Dark mode|[Responsiveness] Light vs Dark mode]]
   * [[Localization|[Responsiveness] Localization]]
