@@ -9,7 +9,7 @@
 * Principles of development
   * [[Android vs iOS Lifecycle|[Principles] Android vs iOS Lifecycle]]
   * [[Weak vs Strong references in Swift|[Principles] Weak vs Strong references in Swift]]
-  * [[Keyword `guard`|[Principles] guard]]
+  * <a href="https://github.com/liweiyap/bouldertagebuch-ios/wiki/%5BPrinciples%5D-Keyword-%60guard%60">Keyword `guard`</a>
 * Responsiveness
   * [[Light vs Dark mode|[Responsiveness] Light vs Dark mode]]
   * [[Localization|[Responsiveness] Localization]]
