@@ -1,2 +1,2 @@
-https://www.hackingwithswift.com/quick-start/understanding-swift/when-to-use-guard-let-rather-than-if-let
+* https://www.hackingwithswift.com/quick-start/understanding-swift/when-to-use-guard-let-rather-than-if-let
 > Use `if let` if you just want to unwrap some optionals, but prefer `guard let` if you’re specifically checking that conditions are correct before continuing
